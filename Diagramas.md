@@ -1,4 +1,4 @@
 # Diagrama de classes
-[Diagrama XML (DRAW.IO)](https://file.io/xhkeWt1c5qd6). 
+[Diagrama XML (DRAW.IO)](https://github.com/ArthurOnly/tads_POO/blob/master/docs/diagramaDeClasses.drawio). 
 
-[Diagrama PNG](https://ibb.co/RD7VyMf)
+[Diagrama PNG](https://github.com/ArthurOnly/tads_POO/blob/master/docs/diagramaDeClasses.png)
