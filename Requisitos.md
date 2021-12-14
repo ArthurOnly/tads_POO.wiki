@@ -9,6 +9,7 @@ Obs: Visando facilitar o desenvolvimento, um restaurante será criado por padrã
   * Cadastrar prato
   * Listar vendas
   * Exibir lucro
+  * Adicionar empregados
 
 * Cliente
   * Fazer cadastro/login/sair
