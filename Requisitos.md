@@ -8,12 +8,13 @@ Obs: Visando facilitar o desenvolvimento, um restaurante será criado por padrã
   * Fazer login/sair
   * Cadastrar prato
   * Listar vendas
-  * Mostrar balanço financeiro
+  * Exibir lucro
 
 * Cliente
   * Fazer cadastro/login/sair
   * Listar restaurantes
   * Listar pratos
-  * Realizar compra
+  * Realizar compra 
+  * Listar compras
   
 Obs: Visando facilitar o desenvolvimento, um restaurante será criado por padrão no início da execução do programa.
