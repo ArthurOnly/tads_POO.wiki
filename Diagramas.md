@@ -1,4 +1,7 @@
 # Diagrama de classes
-[Diagrama XML (DRAW.IO)](https://github.com/ArthurOnly/tads_POO/blob/master/docs/diagramaDeClasses.drawio). 
 
-[Diagrama PNG](https://github.com/ArthurOnly/tads_POO/blob/master/docs/diagramaDeClasses.png)
+[Diagrama](https://github.com/ArthurOnly/tads_POO/blob/master/docs/diagramaDeClasses.png)
+
+# Diagrama de casos de uso
+
+[Diagrama](https://github.com/ArthurOnly/tads_POO/blob/master/docs/useCase.png)
