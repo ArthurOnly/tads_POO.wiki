@@ -2,7 +2,8 @@
 O sistema a ser desenvolvido busca simular uma plataforma como o Google Classroom.
 
 * Estudante
-  * Visualizar tarefas
+  * Acessar salas de aula
+  * Acessar tarefas tarefas
   * Visualizar notas
 
 * Professor
